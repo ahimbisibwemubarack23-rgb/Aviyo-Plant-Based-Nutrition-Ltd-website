@@ -1,0 +1,9 @@
+{
+  "name": "Aviyo Plant-Based Nutrition - Corporate Platform",
+  "description": "A high-performance, modern corporate platform for Aviyo Plant-Based Nutrition Ltd, featuring a full CMS for managing products, impact stories, dietetic blogs, and partnership applications.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
